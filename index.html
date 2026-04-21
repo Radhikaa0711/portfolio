@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Radhikaa S | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {font-family:'Poppins',sans-serif;margin:0;background:#0f172a;color:#fff;}
+
+nav {position:fixed;top:0;width:100%;background:#020617;padding:10px;text-align:center;z-index:1000;}
+nav a {color:#fff;margin:10px;text-decoration:none;font-size:14px;}
+nav a:hover {color:#38bdf8;}
+
+header {height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:linear-gradient(135deg,#1e293b,#0f172a);} 
+header h1 {font-size:3rem;}
+header span {color:#38bdf8;}
+
+.section-box {
+  margin:80px auto;
+  width:85%;
+  background:#1e293b;
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+h2 {margin-bottom:20px;color:#38bdf8;}
+h3 {margin:15px 0;}
+
+.grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+
+.card {background:#0f172a;padding:20px;border-radius:15px;transition:0.3s;}
+.card:hover {transform:scale(1.05);} 
+
+.tag {display:inline-block;background:#38bdf8;color:#000;padding:6px 12px;border-radius:20px;margin:5px;font-size:12px;}
+
+footer {text-align:center;padding:20px;background:#020617;margin-top:40px;}
+
+a {color:#38bdf8;}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#internships">Internships</a>
+  <a href="#achievements">Participation</a>
+  <a href="#courses">Courses</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <h1>Hi, I'm <span>Radhikaa S</span></h1>
+  <p>Developer | AI Enthusiast</p>
+</header>
+
+<div id="about" class="section-box">
+  <h2>About Me</h2>
+  <p>Motivated Computer Science student passionate about Java, Python, and building impactful solutions.</p>
+</div>
+
+<div id="skills" class="section-box">
+  <h2>Skills</h2>
+  <span class="tag">Java</span>
+  <span class="tag">Python</span>
+  <span class="tag">HTML</span>
+  <span class="tag">CSS</span>
+  <span class="tag">Data Structures</span>
+  <span class="tag">OOP</span>
+</div>
+
+<div id="projects" class="section-box">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Food Waste Prediction System</h3>
+      <p>Developed a machine learning model to predict food waste based on consumption patterns. Helps reduce unnecessary waste and improve food management.</p>
+    </div>
+
+    <div class="card">
+      <h3>Green Map Platform</h3>
+      <p>A community-driven web platform that allows users to report waste hotspots, view them on maps, and promote sustainability awareness.</p>
+    </div>
+
+    <div class="card">
+      <h3>Inventory Management System</h3>
+      <p>Designed a system to manage stock levels, track inventory, and automate updates for businesses, improving efficiency and reducing errors.</p>
+    </div>
+  </div>
+</div>
+
+<div id="internships" class="section-box">
+  <h2>Internships</h2>
+  <div class="grid">
+    <div class="card">Cognifyz - Data Science</div>
+    <div class="card">Uptoskills - UI/UX</div>
+    <div class="card">1M1B - AI Sustainability</div>
+  </div>
+</div>
+
+<div id="achievements" class="section-box">
+  <h2>Participation</h2>
+
+  <h3>Quiz & Events</h3>
+  <div class="grid">
+    <div class="card">Hero Campus Challenge Season 10</div>
+    <div class="card">Hack for Green Bharat Hackathon</div>
+    <div class="card">HackerRank</div>
+    <div class="card">ByteBattle</div>
+    <div class="card">Techno Vbiquity</div>
+    <div class="card">AMENTIS</div>
+  </div>
+
+  <h3>Hackathons</h3>
+  <div class="grid">
+    <div class="card">Tutedude Web Development</div>
+    <div class="card">Project Expo</div>
+    <div class="card">Innovista</div>
+  </div>
+</div>
+
+<div id="courses" class="section-box">
+  <h2>Courses & Certifications</h2>
+
+  <h3>Infosys</h3>
+  <div class="grid">
+    <div class="card">Python for Data Science</div>
+    <div class="card">Basic Data Visualization Using Seaborn</div>
+    <div class="card">Statistics for Data Science</div>
+    <div class="card">TechA Python Programming Foundation Certification</div>
+  </div>
+
+  <h3>Cisco</h3>
+  <div class="grid">
+    <div class="card">Introduction to Modern AI</div>
+    <div class="card">Security and Connectivity Support</div>
+  </div>
+
+  <h3>AWS</h3>
+  <div class="grid">
+    <div class="card">Cloud Computing 101</div>
+    <div class="card">Introduction to Generative AI</div>
+    <div class="card">ML Foundations</div>
+  </div>
+
+  <h3>Udemy</h3>
+  <div class="grid">
+    <div class="card">Java Basics for Beginners: Learn Coding with Java</div>
+  </div>
+</div>
+
+<div id="contact" class="section-box">
+  <h2>Contact</h2>
+  <p>Email: radsaras.267@gmail.com</p>
+  <p>Phone: 9171199466</p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/radhikaa-s-885166376" target="_blank">View Profile</a></p>
+</div>
+
+<footer>
+  <p>© 2026 Radhikaa S</p>
+</footer>
+
+</body>
+</html>
